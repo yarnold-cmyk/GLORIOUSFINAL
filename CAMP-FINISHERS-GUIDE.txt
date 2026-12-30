@@ -1,0 +1,6 @@
+GLORIOUS 10.3.6 — FOUR CAMP FINISHERS (PRIVATE TEST)
+36 fighters • 42 arenas • 39 animated arenas + animated title.
+Camp finishers: YAS DIVA! (all fighters); FAN CLACK (DIONYSUS vs other fighters); BL LOVER (SILA winner vs PAYAK); LOVE PARADE (FREYR winner vs DOKKAEBI).
+Other experimental finishers are disabled and their assets are excluded from this edition. All ordinary moves, roster, stages, primary and light cinematic videos are retained.
+Select Surprise to choose eligible moves or pick a named move in Options. Ineligible matches finish normally. Preview cycles named YAS DIVA! across all fighters. OFF disables camp finishes.
+This is a private candidate; no public release.

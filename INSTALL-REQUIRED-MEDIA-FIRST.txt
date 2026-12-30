@@ -1,0 +1,18 @@
+GLORIOUS 10.3.6 — PRIVATE TEST — REQUIRED TWO-PART INSTALL
+Download BOTH your edition ZIP AND GLORIOUS-10.3.6-REQUIRED-Shared-Media.zip.
+Neither edition archive is complete until the required media ZIP has been extracted into the same folder.
+No older build or earlier download is required.
+MAC: put the two ZIPs in Downloads. In Terminal, run:
+  cd ~/Downloads
+  mkdir -p GLORIOUS-10.3.6-OFFLINE
+  unzip -o GLORIOUS-10.3.6-Offline-Game-Part1.zip -d GLORIOUS-10.3.6-OFFLINE
+  unzip -o GLORIOUS-10.3.6-REQUIRED-Shared-Media.zip -d GLORIOUS-10.3.6-OFFLINE
+  open GLORIOUS-10.3.6-OFFLINE/GLORIOUS.html
+For GitHub Pages, use a separate folder:
+  mkdir -p GLORIOUS-10.3.6-WEB
+  unzip -o GLORIOUS-10.3.6-Web-Mobile-Game-Part1.zip -d GLORIOUS-10.3.6-WEB
+  unzip -o GLORIOUS-10.3.6-REQUIRED-Shared-Media.zip -d GLORIOUS-10.3.6-WEB
+Upload all the contents of the WEB folder to your new repository. Do not publish before private acceptance.
+On Windows, extract your chosen edition and the shared media ZIP into the same folder, merging Assets.
+Do not launch the core alone: the title and cinematic arena videos will be missing.
+Cinematic graphics, Arena Animation ON, Reduced Motion OFF.

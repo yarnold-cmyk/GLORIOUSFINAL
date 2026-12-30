@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "revision": "10.3.6-four-finishers",
+  "original": {
+    "yas": {
+      "anyWinner": true,
+      "anyOpponent": true
+    },
+    "fan": {
+      "winners": [
+        "DIONYSUS"
+      ],
+      "anyOpponent": true
+    },
+    "bl": {
+      "pairs": [
+        [
+          "SILA",
+          "PAYAK"
+        ]
+      ]
+    },
+    "parade": {
+      "pairs": [
+        [
+          "FREYR",
+          "DOKKAEBI"
+        ]
+      ]
+    }
+  },
+  "expansion": {},
+  "rules": {
+    "noWrongCharacterArt": true,
+    "readyArtworkOnly": true,
+    "allowAllDifficulties": true,
+    "noCombatChanges": true
+  }
+}
